@@ -1,0 +1,6 @@
+{
+  "name": "우리 지역 AI 날씨 기상캐스터",
+  "description": "초등 교실용 AI 날씨 기상캐스터 - 실시간 날씨, 위성 구름 시뮬레이션, Gemini AI 기상캐스터 맞춤 조언, 학급 소감 Google Sheets 저장 기능",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
